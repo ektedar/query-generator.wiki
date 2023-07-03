@@ -11,7 +11,7 @@ My backend engineering knowledge really relies on Python for the most part, howe
 
 ## ChatGPT
 
-The most fun part was ChatGPT and LangChain. Initially, I was going to just get ChatGPT's response, which I think I could have but without LangChain, I ran into the issue of ANY input being passed through my UI and API into ChatGPT.  This was easily remediated by LangChain's Prompt Templating. I decided to use LangChain to designate a standard template to be passed into ChatGPT's API that the user would be able to control from the UI perspective.  Whatever they entered will be passed into ChatGPT in a standardized format related to database querying. The endpoints will also only return the code and nothing else. This allowed me to only show the Query output from ChatGPT onto the UI with the help of LangChain.
+The most fun part was ChatGPT and LangChain. Initially, I was going to just get ChatGPT's response, which I think I could have but without LangChain, I ran into the issue of ANY input being passed through my UI and API into ChatGPT.  This was easily remediated by LangChain's Prompt Templating. I decided to use LangChain to designate a standard template to be passed into ChatGPT's API that the user wouldn't be able to control from the UI perspective.  Whatever they entered will be passed into ChatGPT in a standardized format related to database querying. The endpoints will also only return the code and nothing else. This allowed me to only show the Query output from ChatGPT onto the UI with the help of LangChain.
 
 ## Verdict
 
